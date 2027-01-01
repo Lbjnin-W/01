@@ -1,0 +1,51 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="lbjnin.win" description="欢迎来到 lbjnin.win —— 一个简单、干净的网站。">
+  <section class="page">
+    <div class="container">
+      <span class="eyebrow">WELCOME</span>
+      <h1>你好，欢迎来到<br />lbjnin.win</h1>
+      <p class="lead">
+        这是一个简单、干净的网站。内容正在持续补充中，欢迎常来看看。
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="/about/">了解本站</a>
+        <a class="btn btn-ghost" href="/contact/">联系我</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid">
+        <div class="card">
+          <h3>简洁</h3>
+          <p>页面清爽，加载快速，专注于内容本身。</p>
+        </div>
+        <div class="card">
+          <h3>持续更新</h3>
+          <p>这是一个长期维护的站点，内容会慢慢丰富。</p>
+        </div>
+        <div class="card">
+          <h3>开放交流</h3>
+          <p>有任何想法或建议，欢迎通过联系页面告诉我。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 8px;
+  }
+
+  .section {
+    padding: 24px 0 0;
+  }
+</style>

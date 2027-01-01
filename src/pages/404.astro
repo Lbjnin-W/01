@@ -1,0 +1,25 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="页面不存在 · lbjnin.win" description="页面不存在。">
+  <section class="page">
+    <div class="container">
+      <span class="eyebrow">404</span>
+      <h1>页面走丢了</h1>
+      <p class="lead">你访问的页面不存在，或者已经被移走了。</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="/">返回首页</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 8px;
+  }
+</style>
